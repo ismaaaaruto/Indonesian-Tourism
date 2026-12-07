@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tarian, upacara adat, dan tradisi Indonesia yang memberi keistimewaan etnik pada tiap daerah.">
+  <title>Kebudayaan Indonesia | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-halaman="budaya">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Indonesian <span>Tourism</span></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="navList">&#9776;</button>
+      <nav aria-label="Menu utama">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" data-menu="beranda">Beranda</a></li>
+          <li><a href="budaya.html" data-menu="budaya">Budaya</a></li>
+          <li><a href="wisata.html" data-menu="wisata">Wisata</a></li>
+          <li><a href="hotel.html" data-menu="hotel">Hotel</a></li>
+          <li><a href="transaksi.html" data-menu="transaksi" class="btn-nav">Pesan Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <h1>Kebudayaan <span style="color:var(--emas)">Indonesia</span></h1>
+        <p>Tarian, upacara, dan tradisi dari berbagai suku yang membuat Nusantara istimewa. Pilih kategori untuk menyaring daftar.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter" id="filterBudaya" role="group" aria-label="Filter kategori budaya">
+          <button type="button" data-filter="semua">Semua</button>
+          <button type="button" data-filter="tarian">Tarian</button>
+          <button type="button" data-filter="upacara">Upacara</button>
+          <button type="button" data-filter="tradisi">Tradisi</button>
+        </div>
+
+        <p id="jumlahBudaya" class="alamat" style="margin-bottom:1.2rem" aria-live="polite"></p>
+        <div class="grid">
+      <article class="card budaya" data-kategori="tarian">
+        <div class="sampul-budaya" style="--c1:#7d0c1f;--c2:#c24a2b"><img class="foto-budaya" 
+          src="foto/Tari Saman.jpg" alt="Tari Saman" loading="lazy"><span>Aceh (Gayo Lues)</span></div>
+        <div class="card-body">
+          <span class="tag">Tarian</span>
+          <h3>Tari Saman</h3>
+          <p>Ditarikan puluhan penari laki-laki yang duduk berbaris rapat. Gerakannya berupa tepukan tangan, dada, dan paha yang diiringi syair.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Gerak makin cepat dan sangat serempak, tanpa alat musik. Diakui UNESCO pada 2011.</p>
+        </div>
+      </article>
+      
+      <article class="card budaya" data-kategori="tarian">
+        <div class="sampul-budaya" style="--c1:#9c3b1a;--c2:#e0a526"><img class="foto-budaya" 
+          src="foto/Tari Kecak.png" alt="Tari Kecak" loading="lazy"><span>Bali</span></div>
+        <div class="card-body">
+          <span class="tag">Tarian</span>
+          <h3>Tari Kecak</h3>
+          <p>Puluhan penari duduk melingkar dan menyerukan &quot;cak&quot; bersahut-sahutan, membawakan kisah Ramayana.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Tidak memakai gamelan. Suara manusia menjadi musiknya. Paling indah ditonton saat matahari terbenam.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tarian">
+        <div class="sampul-budaya" style="--c1:#0f6a56;--c2:#3aa58d"><img class="foto-budaya" 
+          src="foto/Tari Pendet.jpeg" alt="Tari Pendet" loading="lazy"><span>Bali</span></div>
+        <div class="card-body">
+          <span class="tag">Tarian</span>
+          <h3>Tari Pendet</h3>
+          <p>Tari penyambutan yang dibawakan penari putri sambil menaburkan bunga dari sebuah mangkuk perak.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Awalnya tari persembahan di pura, kini dipakai untuk menyambut tamu.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tarian">
+        <div class="sampul-budaya" style="--c1:#5c1a2b;--c2:#b3122b"><img class="foto-budaya" 
+          src="foto/Reog Ponorogo.jpeg" alt="Reog Ponorogo" loading="lazy"><span>Jawa Timur</span></div>
+        <div class="card-body">
+          <span class="tag">Tarian</span>
+          <h3>Reog Ponorogo</h3>
+          <p>Pertunjukan dengan topeng singa raksasa berhias bulu merak yang disebut dadak merak.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Topeng seberat puluhan kilogram ditopang kekuatan gigi dan leher penari.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tarian">
+        <div class="sampul-budaya" style="--c1:#8a4b0f;--c2:#e0a526"><img class="foto-budaya" 
+          src="foto/Tari Piring.jpg" alt="Tari Piring" loading="lazy"><span>Sumatera Barat</span></div>
+        <div class="card-body">
+          <span class="tag">Tarian</span>
+          <h3>Tari Piring</h3>
+          <p>Penari membawa piring di telapak tangan dan mengayunkannya dengan cepat tanpa menjatuhkannya.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Pada puncak tarian, penari menari di atas pecahan piring.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tarian">
+        <div class="sampul-budaya" style="--c1:#2a4a8a;--c2:#6a8fd6"><img class="foto-budaya" 
+          src="foto/Tari Jaipong.jpg" alt="Tari Jaipong" loading="lazy"><span>Jawa Barat</span></div>
+        <div class="card-body">
+          <span class="tag">Tarian</span>
+          <h3>Tari Jaipong</h3>
+          <p>Tarian pergaulan Sunda yang memadukan ketuk tilu, pencak silat, dan irama kendang yang dinamis.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Gerak pinggul, bahu, dan tangan yang lincah mengikuti hentakan kendang.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="upacara">
+        <div class="sampul-budaya" style="--c1:#7a1d1d;--c2:#d9822b"><img class="foto-budaya" 
+          src="foto/Ngaben.jpeg" alt="Ngaben" loading="lazy"><span>Bali</span></div>
+        <div class="card-body">
+          <span class="tag">Upacara</span>
+          <h3>Ngaben</h3>
+          <p>Upacara kremasi umat Hindu Bali untuk mengantar roh leluhur menuju alam berikutnya.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Jenazah diarak dalam bade (menara) yang berhias warna-warni, disertai gamelan.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="upacara">
+        <div class="sampul-budaya" style="--c1:#3b2a1a;--c2:#8a6a3a"><img class="foto-budaya" 
+          src="foto/Rambu Solo.jpeg" alt="Rambu Solo&#x27;" loading="lazy"><span>Tana Toraja, Sulawesi Selatan</span></div>
+        <div class="card-body">
+          <span class="tag">Upacara</span>
+          <h3>Rambu Solo&#x27;</h3>
+          <p>Upacara pemakaman adat Toraja yang dilangsungkan sebagai penghormatan terakhir kepada orang yang meninggal.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Berlangsung beberapa hari dan melibatkan keluarga besar serta penyembelihan kerbau. Banyak digelar pada Juli sampai September.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="upacara">
+        <div class="sampul-budaya" style="--c1:#0f6a56;--c2:#8ac26a"><img class="foto-budaya" 
+          src="foto/Sekaten.jpeg" alt="Sekaten" loading="lazy"><span>Yogyakarta &amp; Surakarta</span></div>
+        <div class="card-body">
+          <span class="tag">Upacara</span>
+          <h3>Sekaten</h3>
+          <p>Perayaan Maulid Nabi di lingkungan keraton, ditandai dengan bunyi dua perangkat gamelan pusaka.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Ditutup dengan Grebeg Maulud, yaitu arak-arakan gunungan hasil bumi.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="upacara">
+        <div class="sampul-budaya" style="--c1:#1a3b6b;--c2:#2a8fb0"><img class="foto-budaya" 
+          src="foto/Tabuik.jpeg" alt="Tabuik" loading="lazy"><span>Pariaman, Sumatera Barat</span></div>
+        <div class="card-body">
+          <span class="tag">Upacara</span>
+          <h3>Tabuik</h3>
+          <p>Tradisi masyarakat Pariaman memperingati Asyura dengan membuat menara tabuik yang tinggi.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Tabuik diarak lalu dilarung ke laut di akhir acara.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="upacara">
+        <div class="sampul-budaya" style="--c1:#6b3a1a;--c2:#c07a2a"><img class="foto-budaya" 
+          src="foto/Pasola.jpeg" alt="Pasola" loading="lazy"><span>Sumba, Nusa Tenggara Timur</span></div>
+        <div class="card-body">
+          <span class="tag">Upacara</span>
+          <h3>Pasola</h3>
+          <p>Dua kelompok penunggang kuda saling melempar lembing kayu dalam rangkaian upacara adat.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Digelar pada musim tertentu (sekitar Februari sampai Maret) sebagai bagian dari ritual kesuburan.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="upacara">
+        <div class="sampul-budaya" style="--c1:#4a2a6a;--c2:#8a5ac2"><img class="foto-budaya" 
+          src="foto/Yadnya Kasada.jpg" alt="Yadnya Kasada" loading="lazy"><span>Gunung Bromo, Jawa Timur</span></div>
+        <div class="card-body">
+          <span class="tag">Upacara</span>
+          <h3>Yadnya Kasada</h3>
+          <p>Upacara masyarakat Tengger yang melarung hasil bumi dan ternak ke kawah Gunung Bromo.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Dilakukan di tepi kawah gunung berapi aktif, dengan perjalanan sejak dini hari.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tradisi">
+        <div class="sampul-budaya" style="--c1:#1a3b6b;--c2:#b3122b"><img class="foto-budaya" 
+          src="foto/batik.jpeg" alt="Batik" loading="lazy"><span>Seluruh Nusantara</span></div>
+        <div class="card-body">
+          <span class="tag">Tradisi</span>
+          <h3>Batik</h3>
+          <p>Kain bergambar yang dibuat dengan menorehkan malam (lilin) lalu dicelup warna, dengan motif khas tiap daerah.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Ditetapkan UNESCO pada 2009. Setiap 2 Oktober diperingati sebagai Hari Batik Nasional.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tradisi">
+        <div class="sampul-budaya" style="--c1:#2b1a3b;--c2:#7a4aa0"><img class="foto-budaya" 
+          src="foto/Wayang Kulit.jpeg" alt="Wayang Kulit" loading="lazy"><span>Jawa &amp; Bali</span></div>
+        <div class="card-body">
+          <span class="tag">Tradisi</span>
+          <h3>Wayang Kulit</h3>
+          <p>Pertunjukan bayangan dari boneka kulit yang digerakkan oleh seorang dalang di balik layar putih (kelir).</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Satu dalang menyuarakan semua tokoh, diiringi gamelan dan sinden semalam suntuk.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tradisi">
+        <div class="sampul-budaya" style="--c1:#0f6a56;--c2:#c0a32a"><img class="foto-budaya" 
+          src="foto/Angklung.jpeg" alt="Angklung" loading="lazy"><span>Jawa Barat</span></div>
+        <div class="card-body">
+          <span class="tag">Tradisi</span>
+          <h3>Angklung</h3>
+          <p>Alat musik bambu yang dimainkan dengan cara digoyangkan sehingga menghasilkan nada.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Satu angklung hanya satu nada, jadi lagu baru terdengar bila dimainkan bersama. Diakui UNESCO pada 2010.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tradisi">
+        <div class="sampul-budaya" style="--c1:#7d0c1f;--c2:#3b3b3b"><img class="foto-budaya" 
+          src="foto/Pencak Silat.jpeg" alt="Pencak Silat" loading="lazy"><span>Nusantara</span></div>
+        <div class="card-body">
+          <span class="tag">Tradisi</span>
+          <h3>Pencak Silat</h3>
+          <p>Seni bela diri tradisional yang memadukan gerak, keindahan, dan nilai kesopanan.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Ditetapkan UNESCO pada 2019. Banyak perguruan memiliki gaya dan musik pengiring sendiri.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tradisi">
+        <div class="sampul-budaya" style="--c1:#4a5a2a;--c2:#8aa04a"><img class="foto-budaya" 
+          src="foto/Lompat Batu (Fahombo).jpeg" alt="Lompat Batu (Fahombo)" loading="lazy"><span>Nias, Sumatera Utara</span></div>
+        <div class="card-body">
+          <span class="tag">Tradisi</span>
+          <h3>Lompat Batu (Fahombo)</h3>
+          <p>Pemuda Nias melompati susunan batu setinggi sekitar dua meter.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Dahulu menjadi tanda seorang pemuda telah dewasa dan siap melindungi desanya.</p>
+        </div>
+      </article>
+
+      <article class="card budaya" data-kategori="tradisi">
+        <div class="sampul-budaya" style="--c1:#6b3a1a;--c2:#d9a05a"><img class="foto-budaya" 
+          src="foto/Noken.jpeg" alt="Noken" loading="lazy"><span>Papua</span></div>
+        <div class="card-body">
+          <span class="tag">Tradisi</span>
+          <h3>Noken</h3>
+          <p>Tas rajut dari serat kulit kayu atau daun yang dibawa dengan menggantungkan talinya di kepala.</p>
+          <p class="keistimewaan"><strong>Keistimewaan:</strong> Dipakai membawa hasil kebun, bahkan bayi. UNESCO mengakuinya pada 2012.</p>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Diakui dunia</span>
+          <h2>Warisan budaya takbenda UNESCO dari Indonesia</h2>
+        </div>
+        <div class="tabel-bungkus">
+          <table>
+            <caption>Sebagian warisan budaya Indonesia yang tercatat di UNESCO.</caption>
+            <thead><tr><th>Warisan budaya</th><th>Asal</th><th class="angka">Tahun</th></tr></thead>
+            <tbody>
+              <tr><td>Wayang</td><td>Indonesia (Jawa &amp; Bali)</td><td class="angka">2008</td></tr>
+              <tr><td>Keris</td><td>Indonesia</td><td class="angka">2008</td></tr>
+              <tr><td>Batik</td><td>Indonesia</td><td class="angka">2009</td></tr>
+              <tr><td>Angklung</td><td>Jawa Barat</td><td class="angka">2010</td></tr>
+              <tr><td>Tari Saman</td><td>Aceh</td><td class="angka">2011</td></tr>
+              <tr><td>Noken, tas rajut multifungsi</td><td>Papua</td><td class="angka">2012</td></tr>
+              <tr><td>Tiga genre tari tradisional Bali</td><td>Bali</td><td class="angka">2015</td></tr>
+              <tr><td>Seni pembuatan perahu Pinisi</td><td>Sulawesi Selatan</td><td class="angka">2017</td></tr>
+              <tr><td>Pencak Silat</td><td>Indonesia</td><td class="angka">2019</td></tr>
+              <tr><td>Gamelan</td><td>Indonesia (Jawa &amp; Bali)</td><td class="angka">2021</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Etika berkunjung</span>
+          <h2>Menghormati budaya setempat</h2>
+        </div>
+        <ul class="daftar-etika">
+          <li>Berpakaian sopan saat memasuki pura, masjid, candi, dan rumah adat. Beberapa tempat menyediakan kain atau selendang.</li>
+          <li>Minta izin sebelum memotret orang, upacara, atau tempat ibadah.</li>
+          <li>Gunakan tangan kanan untuk memberi atau menerima sesuatu.</li>
+          <li>Lepas alas kaki bila diminta di depan pintu rumah atau tempat ibadah.</li>
+          <li>Jangan menaiki bangunan suci atau sesajen yang diletakkan di tanah.</li>
+        </ul>
+        <div class="hero-aksi" style="margin-top:2rem">
+          <a class="btn" href="wisata.html">Lihat tempat wisata</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Panduan wisata budaya dan alam Nusantara, dari Sabang sampai Merauke. Pesan perjalanan, hotel, dan paket wisata dalam satu tempat.</p>
+        </div>
+        <div>
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="budaya.html">Kebudayaan</a></li>
+            <li><a href="wisata.html">Tempat Wisata</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Pemesanan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <ul>
+            <li>info@indonesiantourism.gmail</li>
+            <li>+62 21 1010 0000</li>
+            <li>Senin - Jumat, 08.00 - 17.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+       <p class="copyright">&copy; <span id="tahun">2026</span> Indonesian Tourism. Hak Cipta Dilindungi Undang-Undang. Harga dan ketersediaan paket dapat berubah sewaktu-waktu. Sabihisma Fetra - 241011401414.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

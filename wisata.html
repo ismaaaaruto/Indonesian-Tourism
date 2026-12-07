@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar tempat wisata terbaik di Indonesia: candi, gunung, pantai, danau, dan desa budaya.">
+  <title>Tempat Wisata Terbaik di Indonesia | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-halaman="wisata">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Indonesian <span>Tourism</span></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="navList">&#9776;</button>
+      <nav aria-label="Menu utama">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" data-menu="beranda">Beranda</a></li>
+          <li><a href="budaya.html" data-menu="budaya">Budaya</a></li>
+          <li><a href="wisata.html" data-menu="wisata">Wisata</a></li>
+          <li><a href="hotel.html" data-menu="hotel">Hotel</a></li>
+          <li><a href="transaksi.html" data-menu="transaksi" class="btn-nav">Pesan Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <h1>Tempat Wisata <span style="color:var(--emas)">Terbaik</span></h1>
+        <p>Sembilan destinasi pilihan di Jawa, Bali, Nusa Tenggara, Sumatera, Sulawesi, dan Papua. Setiap destinasi punya paket yang bisa langsung dipesan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter" id="filterWisata" role="group" aria-label="Filter jenis wisata">
+          <button type="button" class="aktif" data-filter="semua">Semua</button>
+          <button type="button" data-filter="budaya">Budaya</button>
+          <button type="button" data-filter="alam">Alam</button>
+          <button type="button" data-filter="bahari">Bahari</button>
+        </div>
+        <div class="grid">
+      <article class="card wisata" data-tipe="budaya">
+        <img class="card-img" src="foto/borobudur.jpeg" alt="Ilustrasi Candi Borobudur" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Budaya</span>
+          <h3>Candi Borobudur</h3>
+          <div class="meta"><span>&#128205; Magelang, Jawa Tengah</span></div>
+          <p>Candi Buddha terbesar di dunia dari abad ke-8 dengan lebih dari 2.600 panel relief. Tercatat sebagai Situs Warisan Dunia UNESCO sejak 1991.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> Pagi hari, saat matahari terbit</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=yogya">Pesan paket</a></div>
+        </div>
+      </article>
+
+      <article class="card wisata" data-tipe="budaya">
+        <img class="card-img" src="foto/Candi Prambanan.jpg" alt="Ilustrasi Candi Prambanan" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Budaya</span>
+          <h3>Candi Prambanan</h3>
+          <div class="meta"><span>&#128205; Sleman, DI Yogyakarta</span></div>
+          <p>Kompleks candi Hindu dengan menara-menara ramping setinggi hampir 50 meter. Pada malam tertentu digelar Sendratari Ramayana di panggung terbuka.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> Sore menjelang senja</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=yogya">Pesan paket</a></div>
+        </div>
+      </article>
+
+      <article class="card wisata" data-tipe="alam">
+        <img class="card-img" src="foto/bromo.jpeg" alt="Ilustrasi Gunung Bromo" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Alam</span>
+          <h3>Gunung Bromo</h3>
+          <div class="meta"><span>&#128205; Jawa Timur</span></div>
+          <p>Gunung berapi aktif di tengah lautan pasir. Wisatawan biasanya menikmati matahari terbit dari Penanjakan, lalu berjalan ke tepi kawah.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> April sampai Oktober (musim kemarau)</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=bromo">Pesan paket</a></div>
+        </div>
+      </article>
+      <article class="card wisata" data-tipe="budaya">
+        <img class="card-img" src="foto/Ubud.jpg" alt="Ilustrasi Ubud" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Budaya</span>
+          <h3>Ubud</h3>
+          <div class="meta"><span>&#128205; Gianyar, Bali</span></div>
+          <p>Pusat seni dan budaya Bali. Ada sawah terasering Tegalalang, Hutan Monyet, galeri lukisan, dan pertunjukan tari hampir setiap malam.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> April sampai September</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=bali">Pesan paket</a></div>
+        </div>
+      </article>
+
+      <article class="card wisata" data-tipe="alam">
+        <img class="card-img" src="foto/Tanah Lot.jpeg" alt="Ilustrasi Tanah Lot" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Alam</span>
+          <h3>Tanah Lot</h3>
+          <div class="meta"><span>&#128205; Tabanan, Bali</span></div>
+          <p>Pura laut di atas batu karang yang dikelilingi ombak. Pemandangan matahari terbenamnya salah satu yang paling terkenal di Bali.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> Sore hari, saat air laut surut</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=bali">Pesan paket</a></div>
+        </div>
+      </article>
+
+      <article class="card wisata" data-tipe="bahari">
+        <img class="card-img" src="foto/Pulau Komodo.jpg" alt="Ilustrasi Pulau Komodo" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Bahari</span>
+          <h3>Pulau Komodo</h3>
+          <div class="meta"><span>&#128205; Labuan Bajo, Nusa Tenggara Timur</span></div>
+          <p>Rumah bagi komodo, kadal terbesar di dunia. Taman Nasional Komodo juga memiliki Pulau Padar dan Pantai Merah Muda, serta masuk daftar Warisan Dunia UNESCO sejak 1991.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> April sampai November</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=komodo">Pesan paket</a></div>
+        </div>
+      </article>
+
+      <article class="card wisata" data-tipe="bahari">
+        <img class="card-img" src="foto/Raja Ampat.png" alt="Ilustrasi Raja Ampat" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Bahari</span>
+          <h3>Raja Ampat</h3>
+          <div class="meta"><span>&#128205; Papua Barat Daya</span></div>
+          <p>Gugusan pulau karang yang terkenal sebagai salah satu tempat menyelam terbaik di dunia dengan keanekaragaman terumbu karang yang sangat tinggi.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> Oktober sampai April</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=rajaampat">Pesan paket</a></div>
+        </div>
+      </article>
+
+      <article class="card wisata" data-tipe="alam">
+        <img class="card-img" src="foto/Danau Toba.jpeg" alt="Ilustrasi Danau Toba" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Alam</span>
+          <h3>Danau Toba</h3>
+          <div class="meta"><span>&#128205; Sumatera Utara</span></div>
+          <p>Danau vulkanik terbesar di Asia Tenggara dengan Pulau Samosir di tengahnya. Di sana ada desa-desa tradisional dan budaya Batak yang masih hidup.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> Juni sampai September</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=toba">Pesan paket</a></div>
+        </div>
+      </article>
+
+      <article class="card wisata" data-tipe="budaya">
+        <img class="card-img" src="foto/Tana Toraja.png" alt="Ilustrasi Tana Toraja" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Budaya</span>
+          <h3>Tana Toraja</h3>
+          <div class="meta"><span>&#128205; Sulawesi Selatan</span></div>
+          <p>Dataran tinggi dengan rumah adat tongkonan beratap melengkung, makam di tebing batu, dan upacara adat yang terkenal.</p>
+          <p class="alamat"><strong>Waktu terbaik:</strong> Juli sampai September (musim upacara)</p>
+          <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=toraja">Pesan paket</a></div>
+        </div>
+      </article>
+        </div>
+        <p class="catatan">Waktu terbaik berkunjung adalah rekomendasi umum dan dapat berubah mengikuti kondisi cuaca setempat.</p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Paket wisata</span>
+          <h2>Harga paket per orang</h2>
+          <p>Paket sudah termasuk pemandu, transportasi selama tur, dan tiket masuk utama. Hotel dipesan terpisah.</p>
+        </div>
+        <div class="tabel-bungkus">
+          <table id="tabelPaket">
+            <caption>Harga ilustrasi, belum termasuk pajak 11%.</caption>
+            <thead><tr><th>Paket</th><th>Durasi</th><th class="angka">Harga / orang</th><th></th></tr></thead>
+            <tbody id="tabelPaketBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Panduan wisata budaya dan alam Nusantara, dari Sabang sampai Merauke. Pesan perjalanan, hotel, dan paket wisata dalam satu tempat.</p>
+        </div>
+        <div>
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="budaya.html">Kebudayaan</a></li>
+            <li><a href="wisata.html">Tempat Wisata</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Pemesanan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <ul>
+            <li>info@indonesiantourism.gmail</li>
+            <li>+62 21 1010 0000</li>
+            <li>Senin - Jumat, 08.00 - 17.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+       <p class="copyright">&copy; <span id="tahun">2026</span> Indonesian Tourism. Hak Cipta Dilindungi Undang-Undang. Harga dan ketersediaan paket dapat berubah sewaktu-waktu. Sabihisma Fetra - 241011401414.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

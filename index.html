@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Indonesian Tourism: informasi budaya, tempat wisata, hotel favorit, dan pemesanan paket perjalanan ke Indonesia.">
+  <title>Indonesian Tourism | Jelajahi Budaya dan Alam Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-halaman="beranda">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Indonesian <span>Tourism</span></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="navList">&#9776;</button>
+      <nav aria-label="Menu utama">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" data-menu="beranda">Beranda</a></li>
+          <li><a href="budaya.html" data-menu="budaya">Budaya</a></li>
+          <li><a href="wisata.html" data-menu="wisata">Wisata</a></li>
+          <li><a href="hotel.html" data-menu="hotel">Hotel</a></li>
+          <li><a href="transaksi.html" data-menu="transaksi" class="btn-nav">Pesan Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">SELAMAT DATANG DI NUSANTARA</span>
+          <h1 class="hero-title">Indonesian <span>Tourism</span></h1>
+          <p class="hero-desc">Dari tarian Saman di Aceh sampai terumbu karang Raja Ampat. Temukan budaya, tempat wisata, dan hotel terbaik di Indonesia, lalu pesan perjalanan Anda dalam beberapa langkah.</p>
+          <div class="hero-aksi">
+            <a href="wisata.html" class="btn btn-emas">Jelajahi Wisata</a>
+            <a href="transaksi.html" class="btn btn-garis">Pesan Perjalanan</a>
+          </div>
+        </div>
+        <div class="hero-gambar">
+          <img src="foto/borobudur.jpeg" alt="Indonesia">
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTIK -->
+    <div class="container">
+      <div class="statistik">
+        <div class="stat"><strong>38</strong><span>Provinsi</span></div>
+        <div class="stat"><strong>17.000+</strong><span>Pulau</span></div>
+        <div class="stat"><strong>1.300+</strong><span>Suku bangsa</span></div>
+        <div class="stat"><strong>700+</strong><span>Bahasa daerah</span></div>
+      </div>
+    </div>
+
+    <!-- MENU UTAMA -->
+    <section class="section">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Mulai dari sini</span>
+          <h2>Apa yang ingin Anda temukan?</h2>
+          <p>Tiga halaman utama untuk merencanakan kunjungan Anda ke Indonesia.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card kartu-menu">
+            <div class="card-body">
+              <span class="ikon">B</span>
+              <h3>Kebudayaan Indonesia</h3>
+              <p>Tarian, upacara adat, dan tradisi yang membuat tiap suku punya keistimewaan sendiri.</p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="budaya.html">Lihat budaya</a></div>
+            </div>
+          </article>
+          <article class="card kartu-menu">
+            <div class="card-body">
+              <span class="ikon">W</span>
+              <h3>Tempat Wisata Terbaik</h3>
+              <p>Candi, gunung, pantai, dan danau yang wajib dikunjungi, lengkap dengan waktu terbaiknya.</p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="wisata.html">Lihat wisata</a></div>
+            </div>
+          </article>
+          <article class="card kartu-menu">
+            <div class="card-body">
+              <span class="ikon">H</span>
+              <h3>Hotel Favorit</h3>
+              <p>Pilihan hotel dengan fasilitas, harga per malam, dan alamat yang jelas di berbagai kota.</p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="hotel.html">Lihat hotel</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTINASI UNGGULAN -->
+    <section class="section alt">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Destinasi unggulan</span>
+          <h2>Tiga tempat untuk memulai</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <img class="card-img" src="foto/borobudur.jpeg" alt="Ilustrasi Candi Borobudur">
+            <div class="card-body">
+              <span class="tag">Budaya</span>
+              <h3>Candi Borobudur</h3>
+              <p>Candi Buddha terbesar di dunia, di Magelang, Jawa Tengah.</p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=yogya">Pesan paket</a></div>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="foto/Raja Ampat.png" alt="Ilustrasi Raja Ampat">
+            <div class="card-body">
+              <span class="tag">Bahari</span>
+              <h3>Raja Ampat</h3>
+              <p>Gugusan pulau karang dengan terumbu yang sangat kaya, di Papua Barat Daya.</p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=rajaampat">Pesan paket</a></div>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="foto/Ubud.jpg" alt="Ilustrasi sawah terasering Ubud">
+            <div class="card-body">
+              <span class="tag">Budaya</span>
+              <h3>Ubud, Bali</h3>
+              <p>Sawah terasering, galeri seni, dan pertunjukan tari setiap malam.</p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?paket=bali">Pesan paket</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA PESAN -->
+    <section class="section">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Cara memesan</span>
+          <h2>Empat langkah menuju Indonesia</h2>
+        </div>
+        <ol class="langkah">
+          <li><strong>Pilih paket</strong><span>Tentukan destinasi dan paket wisata yang Anda minati.</span></li>
+          <li><strong>Isi formulir</strong><span>Lengkapi data diri, tanggal berangkat, jumlah peserta, dan hotel.</span></li>
+          <li><strong>Pilih pembayaran</strong><span>Transfer bank, kartu kredit, atau e-wallet.</span></li>
+          <li><strong>Simpan kode booking</strong><span>Kode booking muncul setelah pesanan diproses.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SAPAAN -->
+    <section class="section alt">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Sapaan Nusantara</span>
+          <h2>Cara menyapa tamu di berbagai daerah</h2>
+          <p>Belajar satu sapaan sebelum berangkat akan membuat Anda cepat diterima.</p>
+        </div>
+        <div class="tabel-bungkus">
+          <table>
+            <caption>Sapaan selamat datang dalam beberapa bahasa daerah.</caption>
+            <thead><tr><th>Daerah</th><th>Bahasa</th><th>Sapaan</th></tr></thead>
+            <tbody>
+              <tr><td>Nasional</td><td>Bahasa Indonesia</td><td>Selamat datang</td></tr>
+              <tr><td>Jawa Tengah &amp; Yogyakarta</td><td>Jawa</td><td>Sugeng rawuh</td></tr>
+              <tr><td>Jawa Barat</td><td>Sunda</td><td>Wilujeng sumping</td></tr>
+              <tr><td>Bali</td><td>Bali</td><td>Om Swastyastu</td></tr>
+              <tr><td>Sumatera Utara</td><td>Batak</td><td>Horas</td></tr>
+              <tr><td>Sumatera Barat</td><td>Minang</td><td>Salamaik datang</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Panduan wisata budaya dan alam Nusantara, dari Sabang sampai Merauke. Pesan perjalanan, hotel, dan paket wisata dalam satu tempat.</p>
+        </div>
+        <div>
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="budaya.html">Kebudayaan</a></li>
+            <li><a href="wisata.html">Tempat Wisata</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Pemesanan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <ul>
+            <li>info@indonesiantourism.gmail</li>
+            <li>+62 21 1010 0000</li>
+            <li>Senin - Jumat, 08.00 - 17.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+       <p class="copyright">&copy; <span id="tahun">2026</span> Indonesian Tourism. Hak Cipta Dilindungi Undang-Undang. Harga dan ketersediaan paket dapat berubah sewaktu-waktu. Sabihisma Fetra - 241011401414.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

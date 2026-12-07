@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar hotel favorit di Indonesia lengkap dengan fasilitas, harga per malam, alamat, dan informasi penting.">
+  <title>Hotel Favorit di Indonesia | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-halaman="hotel">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Indonesian <span>Tourism</span></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="navList">&#9776;</button>
+      <nav aria-label="Menu utama">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" data-menu="beranda">Beranda</a></li>
+          <li><a href="budaya.html" data-menu="budaya">Budaya</a></li>
+          <li><a href="wisata.html" data-menu="wisata">Wisata</a></li>
+          <li><a href="hotel.html" data-menu="hotel">Hotel</a></li>
+          <li><a href="transaksi.html" data-menu="transaksi" class="btn-nav">Pesan Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <h1>Hotel <span style="color:var(--emas)">Favorit</span></h1>
+        <p>Enam hotel pilihan di Jakarta, Bandung, Yogyakarta, Surabaya, Bali, dan Labuan Bajo. Bandingkan fasilitas dan harganya sebelum memesan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="kontrol-hotel">
+          <div>
+            <label for="filterKota">Kota</label>
+            <select id="filterKota" style="margin-bottom:0">
+              <option value="semua">Semua kota</option>
+            </select>
+          </div>
+          <div>
+            <label for="urutHotel">Urutkan</label>
+            <select id="urutHotel" style="margin-bottom:0">
+              <option value="normal">Rekomendasi</option>
+              <option value="murah">Harga terendah</option>
+              <option value="mahal">Harga tertinggi</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid" id="daftarHotel" aria-live="polite">
+          <article class="card hotel" data-kota="Jakarta" data-harga="2900000" data-urut="0">
+            <img class="card-img" src="foto/hotel-jakarta.jpeg" alt="Foto Hotel Indonesia Kempinski Jakarta" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Jakarta</span>
+              <h3>Hotel Indonesia Kempinski Jakarta</h3>
+              <div class="bintang" aria-label="Bintang 5">★★★★★</div>
+              <p class="alamat">Jl. M.H. Thamrin No. 1, Jakarta Pusat</p>
+              <p>Berada di Bundaran HI, dekat stasiun MRT dan pusat perbelanjaan. Cocok untuk transit sebelum ke destinasi lain.</p>
+              <ul class="fasilitas"><li>Wi-Fi</li><li>Kolam renang</li><li>Spa</li><li>Pusat kebugaran</li><li>Restoran</li><li>Sarapan</li></ul>
+              <p class="harga">Rp2.900.000 <small>/ kamar / malam</small></p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?hotel=kempinski">Pesan hotel ini</a></div>
+            </div>
+          </article>
+
+          <article class="card hotel" data-kota="Bandung" data-harga="950000" data-urut="1">
+            <img class="card-img" src="foto/Savoy Homann Bandung.jpg" alt="Foto Savoy Homann Bandung" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Bandung</span>
+              <h3>Savoy Homann Bandung</h3>
+              <div class="bintang" aria-label="Bintang 4">★★★★</div>
+              <p class="alamat">Jl. Asia Afrika No. 112, Bandung</p>
+              <p>Hotel bersejarah bergaya art deco di kawasan Asia Afrika, dekat Gedung Merdeka.</p>
+              <ul class="fasilitas"><li>Wi-Fi</li><li>Kolam renang</li><li>Restoran</li><li>Sarapan</li><li>Ruang rapat</li></ul>
+              <p class="harga">Rp950.000 <small>/ kamar / malam</small></p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?hotel=savoy">Pesan hotel ini</a></div>
+            </div>
+          </article>
+
+          <article class="card hotel" data-kota="Yogyakarta" data-harga="1950000" data-urut="2">
+            <img class="card-img" src="foto/Hotel Tentrem Yogyakarta.jpg" alt="Foto Hotel Tentrem Yogyakarta" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Yogyakarta</span>
+              <h3>Hotel Tentrem Yogyakarta</h3>
+              <div class="bintang" aria-label="Bintang 5">★★★★★</div>
+              <p class="alamat">Jl. P. Mangkubumi No. 72A, Yogyakarta</p>
+              <p>Dekat Tugu Yogyakarta dan Malioboro. Pas untuk paket Borobudur & Prambanan.</p>
+              <ul class="fasilitas"><li>Wi-Fi</li><li>Kolam renang</li><li>Spa</li><li>Restoran</li><li>Sarapan</li><li>Pusat kebugaran</li></ul>
+              <p class="harga">Rp1.950.000 <small>/ kamar / malam</small></p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?hotel=tentrem">Pesan hotel ini</a></div>
+            </div>
+          </article>
+
+          <article class="card hotel" data-kota="Surabaya" data-harga="1600000" data-urut="3">
+            <img class="card-img" src="foto/Hotel Majapahit Surabaya.jpeg" alt="Foto Hotel Majapahit Surabaya" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Surabaya</span>
+              <h3>Hotel Majapahit Surabaya</h3>
+              <div class="bintang" aria-label="Bintang 5">★★★★★</div>
+              <p class="alamat">Jl. Tunjungan No. 65, Surabaya</p>
+              <p>Bangunan bersejarah era kolonial di jantung kota. Surabaya adalah gerbang menuju Bromo.</p>
+              <ul class="fasilitas"><li>Wi-Fi</li><li>Kolam renang</li><li>Restoran</li><li>Sarapan</li><li>Spa</li></ul>
+              <p class="harga">Rp1.600.000 <small>/ kamar / malam</small></p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?hotel=majapahit">Pesan hotel ini</a></div>
+            </div>
+          </article>
+
+          <article class="card hotel" data-kota="Bali" data-harga="6800000" data-urut="4">
+            <img class="card-img" src="foto/The Mulia Bali.jpeg" alt="Foto The Mulia Bali" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Bali</span>
+              <h3>The Mulia Bali</h3>
+              <div class="bintang" aria-label="Bintang 5">★★★★★</div>
+              <p class="alamat">Jl. Raya Nusa Dua Selatan, Nusa Dua, Bali</p>
+              <p>Resor tepi pantai di kawasan Nusa Dua. Cocok untuk liburan keluarga dan bulan madu.</p>
+              <ul class="fasilitas"><li>Wi-Fi</li><li>Pantai pribadi</li><li>Kolam renang</li><li>Spa</li><li>Restoran</li><li>Sarapan</li><li>Pusat kebugaran</li></ul>
+              <p class="harga">Rp6.800.000 <small>/ kamar / malam</small></p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?hotel=mulia">Pesan hotel ini</a></div>
+            </div>
+          </article>
+
+          <article class="card hotel" data-kota="Labuan Bajo" data-harga="3900000" data-urut="5">
+            <img class="card-img" src="foto/AYANA Komodo Waecicu Beach.jpeg" alt="Foto AYANA Komodo Waecicu Beach" loading="lazy">
+            <div class="card-body">
+              <span class="tag">Labuan Bajo</span>
+              <h3>AYANA Komodo Waecicu Beach</h3>
+              <div class="bintang" aria-label="Bintang 5">★★★★★</div>
+              <p class="alamat">Pantai Waecicu, Labuan Bajo, Nusa Tenggara Timur</p>
+              <p>Resor tepi pantai dengan pemandangan matahari terbenam. Titik awal tur pulau Komodo.</p>
+              <ul class="fasilitas"><li>Wi-Fi</li><li>Pantai</li><li>Kolam renang</li><li>Spa</li><li>Restoran</li><li>Sarapan</li></ul>
+              <p class="harga">Rp3.900.000 <small>/ kamar / malam</small></p>
+              <div class="card-aksi"><a class="btn btn-kecil" href="transaksi.html?hotel=ayana">Pesan hotel ini</a></div>
+            </div>
+          </article>
+        </div>
+        <p class="catatan">Harga adalah perkiraan per kamar per malam dan dapat berubah sesuai musim.</p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Perbandingan</span>
+          <h2>Ringkasan hotel</h2>
+        </div>
+        <div class="tabel-bungkus">
+          <table>
+            <caption>Jam check-in 14.00 dan check-out 12.00 (umum, mohon konfirmasi ke hotel).</caption>
+            <thead><tr><th>Hotel</th><th>Kota</th><th>Bintang</th><th class="angka">Harga / malam</th><th>Check-in / out</th></tr></thead>
+            <tbody id="tabelHotelBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="judul-section">
+          <span class="label">Informasi penting</span>
+          <h2>Sebelum memesan hotel</h2>
+        </div>
+        <ol class="daftar-etika" style="list-style:decimal">
+          <li>Bawa paspor atau kartu identitas saat check-in.</li>
+          <li>Tanyakan kebijakan pembatalan dan pengembalian dana kepada hotel.</li>
+          <li>Pesan jauh hari bila Anda bepergian saat libur panjang, Natal, atau Tahun Baru.</li>
+          <li>Tanyakan layanan antar-jemput bandara bila kedatangan Anda larut malam.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Panduan wisata budaya dan alam Nusantara, dari Sabang sampai Merauke. Pesan perjalanan, hotel, dan paket wisata dalam satu tempat.</p>
+        </div>
+        <div>
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="budaya.html">Kebudayaan</a></li>
+            <li><a href="wisata.html">Tempat Wisata</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Pemesanan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <ul>
+            <li>info@indonesiantourism.gmail</li>
+            <li>+62 21 1010 0000</li>
+            <li>Senin - Jumat, 08.00 - 17.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+       <p class="copyright">&copy; <span id="tahun">2026</span> Indonesian Tourism. Hak Cipta Dilindungi Undang-Undang. Harga dan ketersediaan paket dapat berubah sewaktu-waktu. Sabihisma Fetra - 241011401414.</p>
+  <script src="script.js"></script>
+</body>
+</html>

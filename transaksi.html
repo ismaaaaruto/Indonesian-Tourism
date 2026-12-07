@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pesan paket wisata dan hotel ke Indonesia. Hitung biaya otomatis dan dapatkan kode booking.">
+  <title>Pemesanan Perjalanan | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-halaman="transaksi">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Indonesian <span>Tourism</span></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="navList">&#9776;</button>
+      <nav aria-label="Menu utama">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" data-menu="beranda">Beranda</a></li>
+          <li><a href="budaya.html" data-menu="budaya">Budaya</a></li>
+          <li><a href="wisata.html" data-menu="wisata">Wisata</a></li>
+          <li><a href="hotel.html" data-menu="hotel">Hotel</a></li>
+          <li><a href="transaksi.html" data-menu="transaksi" class="btn-nav">Pesan Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <h1>Pemesanan <span style="color:var(--emas)">Perjalanan</span></h1>
+        <p>Isi formulir di bawah untuk memesan paket wisata dan hotel. Total biaya dihitung otomatis di samping formulir.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="transaksi-grid">
+
+          <form id="formTransaksi" class="form-box" novalidate>
+            <fieldset>
+              <legend>1. Data wisatawan</legend>
+              <div class="baris-form dua">
+                <div>
+                  <label for="nama">Nama lengkap</label>
+                  <input type="text" id="nama" autocomplete="name" placeholder="Sesuai paspor/KTP">
+                  <p class="error" id="err-nama"></p>
+                </div>
+                <div>
+                  <label for="email">Email</label>
+                  <input type="email" id="email" autocomplete="email" placeholder="nama@email.com">
+                  <p class="error" id="err-email"></p>
+                </div>
+                <div>
+                  <label for="telepon">Telepon / WhatsApp</label>
+                  <input type="tel" id="telepon" autocomplete="tel" placeholder="+62 812 3456 7890">
+                  <p class="error" id="err-telepon"></p>
+                </div>
+                <div>
+                  <label for="negara">Negara asal</label>
+                  <input type="text" id="negara" autocomplete="country-name" placeholder="Contoh: Australia">
+                  <p class="error" id="err-negara"></p>
+                </div>
+                <div>
+                  <label for="paspor">Nomor paspor / KTP</label>
+                  <input type="text" id="paspor" placeholder="Nomor identitas">
+                  <p class="error" id="err-paspor"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>2. Paket wisata</legend>
+              <label for="paket">Pilih paket</label>
+              <select id="paket"></select>
+              <div class="baris-form dua">
+                <div>
+                  <label for="tanggal">Tanggal berangkat</label>
+                  <input type="date" id="tanggal">
+                  <p class="error" id="err-tanggal"></p>
+                </div>
+                <div>
+                  <label for="peserta">Jumlah peserta</label>
+                  <input type="number" id="peserta" min="1" max="20" value="2">
+                  <p class="error" id="err-peserta"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>3. Hotel (opsional)</legend>
+              <label for="hotel">Pilih hotel</label>
+              <select id="hotel">
+                <option value="">Tanpa hotel (saya pesan sendiri)</option>
+              </select>
+              <div class="baris-form dua">
+                <div>
+                  <label for="kamar">Jumlah kamar</label>
+                  <input type="number" id="kamar" min="1" max="20" value="1">
+                  <p class="error" id="err-kamar"></p>
+                </div>
+                <div>
+                  <label for="malam">Lama menginap (malam)</label>
+                  <input type="number" id="malam" min="1" max="30" value="2">
+                  <p class="error" id="err-malam"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>4. Pembayaran</legend>
+              <div class="pilihan-bayar" role="radiogroup" aria-label="Metode pembayaran">
+                <label><input type="radio" name="metode" value="Transfer Bank"> Transfer bank</label>
+                <label><input type="radio" name="metode" value="Kartu Kredit"> Kartu kredit</label>
+                <label><input type="radio" name="metode" value="E-Wallet"> E-wallet</label>
+              </div>
+              <p class="error" id="err-metode"></p>
+
+              <label for="promo">Kode promo (opsional)</label>
+              <input type="text" id="promo" placeholder="Coba: NUSANTARA10" autocomplete="off">
+              <p class="hint" id="pesanPromo" aria-live="polite"></p>
+
+              <label for="catatan">Catatan tambahan</label>
+              <textarea id="catatan" placeholder="Contoh: alergi makanan, kursi roda, permintaan khusus"></textarea>
+
+              <label class="cek" for="setuju">
+                <input type="checkbox" id="setuju">
+                <span>Saya telah membaca dan menyetujui Syarat & Ketentuan serta Kebijakan Privasi Indonesian Tourism.</span>
+              </label>
+              <p class="error" id="err-setuju"></p>
+            </fieldset>
+
+            <div class="aksi-form">
+              <button type="submit" class="btn">Proses Pesanan</button>
+              <button type="reset" class="btn btn-reset">Reset</button>
+            </div>
+          </form>
+
+          <aside class="ringkasan" aria-label="Ringkasan biaya">
+            <h3>Ringkasan biaya</h3>
+            <dl>
+              <dt>Paket</dt><dd id="rPaket">-</dd>
+              <dt id="rRincianPaket">-</dt><dd id="rBiayaPaket">Rp0</dd>
+              <dt id="rRincianHotel">Tanpa hotel</dt><dd id="rBiayaHotel">Rp0</dd>
+              <dt>Diskon</dt><dd id="rDiskon">Rp0</dd>
+              <dt>Pajak &amp; layanan (11%)</dt><dd id="rPajak">Rp0</dd>
+            </dl>
+            <div class="total">
+              <div class="total-baris"><span>Total</span><strong id="rTotal">Rp0</strong></div>
+              <p class="estimasi" id="rUsd"></p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Konfirmasi -->
+        <section class="konfirmasi" id="konfirmasi" tabindex="-1" hidden>
+          <h2>Pesanan diterima</h2>
+          <p>Terima kasih. Simpan kode booking berikut untuk pembayaran dan check-in.</p>
+          <span class="kode" id="kodeBooking">-</span>
+          <div class="tabel-bungkus" style="margin-bottom:14px">
+            <table><tbody id="detailKonfirmasi"></tbody></table>
+          </div>
+          <p id="petunjukBayar"></p>
+          <p class="hint" style="margin-top:10px">Harga sudah termasuk pajak dan biaya layanan. Jika mengalami kendala pembayaran, hubungi layanan pelanggan kami di +62 21 1010 0000.</p>
+        </section>
+
+        <!-- Riwayat -->
+        <div class="judul-section" style="margin-top:3rem">
+          <span class="label">Riwayat</span>
+          <h2>Pesanan Anda di perangkat ini</h2>
+        </div>
+        <p class="kosong" id="riwayatKosong">Belum ada pesanan. Pesanan yang Anda proses akan muncul di sini.</p>
+        <div class="tabel-bungkus" id="riwayatBungkus" hidden>
+          <table>
+            <thead><tr><th>Kode</th><th>Paket</th><th>Berangkat</th><th class="angka">Peserta</th><th class="angka">Total</th><th>Status</th><th></th></tr></thead>
+            <tbody id="riwayatBody"></tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px"><button type="button" class="btn btn-kecil btn-reset" id="hapusSemua" hidden>Hapus semua riwayat</button></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Panduan wisata budaya dan alam Nusantara, dari Sabang sampai Merauke. Pesan perjalanan, hotel, dan paket wisata dalam satu tempat.</p>
+        </div>
+        <div>
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="budaya.html">Kebudayaan</a></li>
+            <li><a href="wisata.html">Tempat Wisata</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Pemesanan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <ul>
+            <li>info@indonesiantourism.gmail</li>
+            <li>+62 21 1010 0000</li>
+            <li>Senin - Jumat, 08.00 - 17.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+       <p class="copyright">&copy; <span id="tahun">2026</span> Indonesian Tourism. Hak Cipta Dilindungi Undang-Undang. Harga dan ketersediaan paket dapat berubah sewaktu-waktu. Sabihisma Fetra - 241011401414.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
